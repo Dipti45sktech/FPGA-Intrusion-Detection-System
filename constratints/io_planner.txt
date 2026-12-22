@@ -1,0 +1,57 @@
+GPIO0_IN [PIN 13]	Input	
+GPIO0_OE [PIN 13]	Output	red_led_oe
+GPIO0_OUT [PIN 13]	Output	red_led
+GPIO1_IN [PIN 14]	Input	
+GPIO1_OE [PIN 14]	Output	green_led_oe
+GPIO1_OUT [PIN 14]	Output	green_led
+GPIO2_IN [PIN 15]	Input	
+GPIO2_OE [PIN 15]	Output	
+GPIO2_OUT [PIN 15]	Output	
+GPIO3_IN [PIN 16]	Input	
+GPIO3_OE [PIN 16]	Output	
+GPIO3_OUT [PIN 16]	Output	
+GPIO4_IN [PIN 17]	Input	
+GPIO4_OE [PIN 17]	Output	
+GPIO4_OUT [PIN 17]	Output	
+GPIO5_IN [PIN 18]	Input	
+GPIO5_OE [PIN 18]	Output	
+GPIO5_OUT [PIN 18]	Output	
+GPIO6_IN [PIN 19]	Input	
+GPIO6_OE [PIN 19]	Output	
+GPIO6_OUT [PIN 19]	Output	
+GPIO7_IN [PIN 20]	Input	
+GPIO7_OE [PIN 20]	Output	
+GPIO7_OUT [PIN 20]	Output	
+GPIO8_IN [PIN 23]	Input	
+GPIO8_OE [PIN 23]	Output	
+GPIO8_OUT [PIN 23]	Output	
+GPIO9_IN [PIN 24]	Input	
+GPIO9_OE [PIN 24]	Output	
+GPIO9_OUT [PIN 24]	Output	
+GPIO10_IN [PIN 1]	Input	
+GPIO10_OE [PIN 1]	Output	
+GPIO10_OUT [PIN 1]	Output	
+GPIO11_IN [PIN 2]	Input	
+GPIO11_OE [PIN 2]	Output	
+GPIO11_OUT [PIN 2]	Output	
+GPIO12_IN [PIN 3]	Input	
+GPIO12_OE [PIN 3]	Output	
+GPIO12_OUT [PIN 3]	Output	
+GPIO13_IN [PIN 4]	Input	
+GPIO13_OE [PIN 4]	Output	
+GPIO13_OUT [PIN 4]	Output	
+GPIO14_IN [PIN 5]	Input	
+GPIO14_OE [PIN 5]	Output	
+GPIO14_OUT [PIN 5]	Output	
+GPIO15_IN [PIN 6]	Input	
+GPIO15_OE [PIN 6]	Output	
+GPIO15_OUT [PIN 6]	Output	
+GPIO16_IN [PIN 7]	Input	
+GPIO16_OE [PIN 7]	Output	
+GPIO16_OUT [PIN 7]	Output	
+GPIO17_IN [PIN 8]	Input	switch1
+GPIO17_OE [PIN 8]	Output	
+GPIO17_OUT [PIN 8]	Output	
+GPIO18_IN [PIN 9]	Input	switch2
+GPIO18_OE [PIN 9]	Output	
+GPIO18_OUT [PIN 9]	Output
